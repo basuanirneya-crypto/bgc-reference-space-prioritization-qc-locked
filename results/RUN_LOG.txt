@@ -1,0 +1,32 @@
+[2026-06-18 22:48:06] [INFO] Starting BGC v3 accuracy-lock repair.
+[2026-06-18 22:48:06] [INFO] Input zip selected: /content/work/input/corrected_step03_step04_results_package.zip
+[2026-06-18 22:48:06] [INFO] Extracted corrected_step03_step04_results_package.zip -> /content/work/og_results_unzipped
+[2026-06-18 22:48:06] [INFO] Package root detected: /content/work/og_results_unzipped
+[2026-06-18 22:48:06] [INFO] Loaded tables/corrected_candidate_universe_493.tsv: (493, 14)
+[2026-06-18 22:48:06] [INFO] Loaded tables/pfam_screen_coverage_corrected.tsv: (493, 5)
+[2026-06-18 22:48:06] [INFO] Loaded tables/pfam_resistance_summary_by_gcf_corrected.tsv: (50, 4)
+[2026-06-18 22:48:06] [INFO] Loaded tables/gbk_annotation_resistance_hits_corrected.tsv: (500, 9)
+[2026-06-18 22:48:06] [INFO] Loaded tables/representative_gbk_manifest_corrected.tsv: (306, 9)
+[2026-06-18 22:48:06] [INFO] Loaded tables/missing_representative_gbks_corrected.tsv: (187, 9)
+[2026-06-18 22:48:06] [INFO] Loaded tables/candidate_gbk_cds_annotations_corrected.tsv: (6205, 21)
+[2026-06-18 22:48:07] [INFO] Loaded tables/upstream_number_verification.tsv: (7, 5)
+[2026-06-18 22:48:07] [INFO] Loaded tables/amrfinder_candidate_gcf_results_corrected.tsv: (2, 18)
+[2026-06-18 22:48:07] [INFO] BUG A detected: contig_edge_fraction contained raw counts. Renamed to n_contig_edge.
+[2026-06-18 22:48:07] [INFO] AMRFinder valid mapped rows: 2; status=non_empty_raw_tsv
+[2026-06-18 22:48:07] [INFO] Wrote corrected_candidate_universe_493.tsv: (493, 16)
+[2026-06-18 22:48:07] [INFO] Wrote representative_gbk_manifest_corrected.tsv: (306, 10)
+[2026-06-18 22:48:07] [INFO] Wrote missing_representative_gbks_corrected.tsv: (187, 10)
+[2026-06-18 22:48:07] [INFO] Wrote candidate_gbk_cds_annotations_corrected.tsv: (6205, 22)
+[2026-06-18 22:48:07] [INFO] Wrote gbk_annotation_resistance_hits_corrected.tsv: (500, 11)
+[2026-06-18 22:48:07] [INFO] Wrote gbk_annotation_resistance_summary_by_gcf_corrected.tsv: (493, 6)
+[2026-06-18 22:48:07] [INFO] Wrote pfam_screen_coverage_corrected.tsv: (493, 6)
+[2026-06-18 22:48:07] [INFO] Wrote pfam_resistance_summary_by_gcf_corrected.tsv: (50, 5)
+[2026-06-18 22:48:07] [INFO] Wrote corrected_candidate_ranking_all_493.tsv: (493, 22)
+[2026-06-18 22:48:07] [INFO] Wrote corrected_candidate_shortlist_top50.tsv: (50, 22)
+[2026-06-18 22:48:07] [INFO] Wrote key_candidate_family_evidence_table.tsv: (3, 23)
+[2026-06-18 22:48:07] [INFO] Wrote upstream_number_verification.tsv: (7, 5)
+[2026-06-18 22:48:07] [INFO] Wrote amrfinder_candidate_gcf_results_corrected.tsv: (2, 20)
+[2026-06-18 22:48:07] [INFO] Wrote amrfinder_candidate_gcf_summary_by_gcf_corrected.tsv: (493, 7)
+[2026-06-18 22:48:07] [INFO] Copied /content/work/og_results_unzipped/tables/candidate_gcf_cds_proteins_from_gbk_corrected.faa -> /content/work/results_corrected_v3_accuracy_locked/tables/candidate_gcf_cds_proteins_from_gbk_corrected.faa
+[2026-06-18 22:48:09] [INFO] Figures written.
+[2026-06-18 22:48:09] [INFO] Final hard checks passed.

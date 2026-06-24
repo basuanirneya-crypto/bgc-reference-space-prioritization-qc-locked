@@ -1,0 +1,494 @@
+gcf_id	pfam_screen_status	pfam_resistance_signal_detected	pfam_resistance_signal_score	pfam_evidence_source	family_numeric
+FAM_00023	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	23
+FAM_00027	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	27
+FAM_00028	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	28
+FAM_00072	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	72
+FAM_00136	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	136
+FAM_00175	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	175
+FAM_00069	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	69
+FAM_00122	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	122
+FAM_00126	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	126
+FAM_00014	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	14
+FAM_00366	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	366
+FAM_00230	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	230
+FAM_00153	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	153
+FAM_00021	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	21
+FAM_00041	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	41
+FAM_00095	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	95
+FAM_00094	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	94
+FAM_00192	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	192
+FAM_00100	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	100
+FAM_00166	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	166
+FAM_00220	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	220
+FAM_00009	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	9
+FAM_00082	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	82
+FAM_00209	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	209
+FAM_00222	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	222
+FAM_00223	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	223
+FAM_00248	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	248
+FAM_00267	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	267
+FAM_00008	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	8
+FAM_00229	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	229
+FAM_00226	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	226
+FAM_00016	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	16
+FAM_00078	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	78
+FAM_00124	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	124
+FAM_00149	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	149
+FAM_00189	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	189
+FAM_00207	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	207
+FAM_00252	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	252
+FAM_00365	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	365
+FAM_00006	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	6
+FAM_00039	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	39
+FAM_00108	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	108
+FAM_00115	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	115
+FAM_00162	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	162
+FAM_00191	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	191
+FAM_00247	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	247
+FAM_00295	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	295
+FAM_00483	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	483
+FAM_00005	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	5
+FAM_00007	screened	False	0.0	pfam_profiles_top_novel.tsv (no domain column); matched=[]	7
+FAM_00026	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	26
+FAM_00135	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	135
+FAM_00143	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	143
+FAM_00150	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	150
+FAM_00154	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	154
+FAM_00208	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	208
+FAM_00212	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	212
+FAM_00258	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	258
+FAM_00259	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	259
+FAM_00337	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	337
+FAM_00358	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	358
+FAM_00585	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	585
+FAM_00013	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	13
+FAM_00015	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	15
+FAM_00032	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	32
+FAM_00098	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	98
+FAM_00123	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	123
+FAM_00156	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	156
+FAM_00249	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	249
+FAM_00256	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	256
+FAM_00262	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	262
+FAM_00406	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	406
+FAM_00418	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	418
+FAM_00431	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	431
+FAM_00010	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	10
+FAM_00017	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	17
+FAM_00025	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	25
+FAM_00080	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	80
+FAM_00089	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	89
+FAM_00137	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	137
+FAM_00148	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	148
+FAM_00163	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	163
+FAM_00181	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	181
+FAM_00199	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	199
+FAM_00227	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	227
+FAM_00231	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	231
+FAM_00260	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	260
+FAM_00315	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	315
+FAM_00388	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	388
+FAM_00407	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	407
+FAM_00410	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	410
+FAM_00481	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	481
+FAM_00503	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	503
+FAM_00533	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	533
+FAM_00534	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	534
+FAM_00579	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	579
+FAM_00604	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	604
+FAM_00018	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	18
+FAM_00019	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	19
+FAM_00073	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	73
+FAM_00097	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	97
+FAM_00158	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	158
+FAM_00201	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	201
+FAM_00250	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	250
+FAM_00251	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	251
+FAM_00253	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	253
+FAM_00296	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	296
+FAM_00307	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	307
+FAM_00327	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	327
+FAM_00328	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	328
+FAM_00375	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	375
+FAM_00387	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	387
+FAM_00479	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	479
+FAM_00500	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	500
+FAM_00501	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	501
+FAM_00572	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	572
+FAM_00619	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	619
+FAM_00001	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	1
+FAM_00062	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	62
+FAM_00070	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	70
+FAM_00071	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	71
+FAM_00101	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	101
+FAM_00121	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	121
+FAM_00134	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	134
+FAM_00164	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	164
+FAM_00180	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	180
+FAM_00205	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	205
+FAM_00213	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	213
+FAM_00214	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	214
+FAM_00224	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	224
+FAM_00236	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	236
+FAM_00246	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	246
+FAM_00280	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	280
+FAM_00302	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	302
+FAM_00340	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	340
+FAM_00342	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	342
+FAM_00351	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	351
+FAM_00383	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	383
+FAM_00393	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	393
+FAM_00396	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	396
+FAM_00405	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	405
+FAM_00426	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	426
+FAM_00429	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	429
+FAM_00449	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	449
+FAM_00473	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	473
+FAM_00487	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	487
+FAM_00538	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	538
+FAM_00553	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	553
+FAM_00564	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	564
+FAM_00596	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	596
+FAM_00040	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	40
+FAM_00059	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	59
+FAM_00065	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	65
+FAM_00067	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	67
+FAM_00074	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	74
+FAM_00081	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	81
+FAM_00090	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	90
+FAM_00091	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	91
+FAM_00096	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	96
+FAM_00102	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	102
+FAM_00116	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	116
+FAM_00118	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	118
+FAM_00120	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	120
+FAM_00132	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	132
+FAM_00147	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	147
+FAM_00151	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	151
+FAM_00160	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	160
+FAM_00169	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	169
+FAM_00176	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	176
+FAM_00186	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	186
+FAM_00242	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	242
+FAM_00273	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	273
+FAM_00285	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	285
+FAM_00288	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	288
+FAM_00303	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	303
+FAM_00305	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	305
+FAM_00308	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	308
+FAM_00311	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	311
+FAM_00325	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	325
+FAM_00331	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	331
+FAM_00346	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	346
+FAM_00348	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	348
+FAM_00356	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	356
+FAM_00367	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	367
+FAM_00395	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	395
+FAM_00409	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	409
+FAM_00433	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	433
+FAM_00447	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	447
+FAM_00456	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	456
+FAM_00457	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	457
+FAM_00461	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	461
+FAM_00482	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	482
+FAM_00506	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	506
+FAM_00514	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	514
+FAM_00545	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	545
+FAM_00547	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	547
+FAM_00630	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	630
+FAM_00653	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	653
+FAM_00662	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	662
+FAM_00011	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	11
+FAM_00034	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	34
+FAM_00035	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	35
+FAM_00038	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	38
+FAM_00042	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	42
+FAM_00079	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	79
+FAM_00103	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	103
+FAM_00104	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	104
+FAM_00109	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	109
+FAM_00117	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	117
+FAM_00138	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	138
+FAM_00144	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	144
+FAM_00159	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	159
+FAM_00161	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	161
+FAM_00165	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	165
+FAM_00172	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	172
+FAM_00173	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	173
+FAM_00177	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	177
+FAM_00182	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	182
+FAM_00188	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	188
+FAM_00196	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	196
+FAM_00203	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	203
+FAM_00210	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	210
+FAM_00215	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	215
+FAM_00218	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	218
+FAM_00232	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	232
+FAM_00239	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	239
+FAM_00244	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	244
+FAM_00245	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	245
+FAM_00254	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	254
+FAM_00261	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	261
+FAM_00269	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	269
+FAM_00272	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	272
+FAM_00287	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	287
+FAM_00306	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	306
+FAM_00309	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	309
+FAM_00313	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	313
+FAM_00323	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	323
+FAM_00333	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	333
+FAM_00341	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	341
+FAM_00343	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	343
+FAM_00344	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	344
+FAM_00347	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	347
+FAM_00353	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	353
+FAM_00369	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	369
+FAM_00374	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	374
+FAM_00376	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	376
+FAM_00381	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	381
+FAM_00386	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	386
+FAM_00390	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	390
+FAM_00403	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	403
+FAM_00411	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	411
+FAM_00414	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	414
+FAM_00419	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	419
+FAM_00423	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	423
+FAM_00428	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	428
+FAM_00432	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	432
+FAM_00434	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	434
+FAM_00436	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	436
+FAM_00441	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	441
+FAM_00443	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	443
+FAM_00444	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	444
+FAM_00455	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	455
+FAM_00459	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	459
+FAM_00463	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	463
+FAM_00469	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	469
+FAM_00474	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	474
+FAM_00485	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	485
+FAM_00496	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	496
+FAM_00498	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	498
+FAM_00508	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	508
+FAM_00509	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	509
+FAM_00511	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	511
+FAM_00513	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	513
+FAM_00518	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	518
+FAM_00522	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	522
+FAM_00528	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	528
+FAM_00541	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	541
+FAM_00543	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	543
+FAM_00550	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	550
+FAM_00552	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	552
+FAM_00561	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	561
+FAM_00574	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	574
+FAM_00590	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	590
+FAM_00595	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	595
+FAM_00598	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	598
+FAM_00603	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	603
+FAM_00607	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	607
+FAM_00608	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	608
+FAM_00611	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	611
+FAM_00616	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	616
+FAM_00618	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	618
+FAM_00626	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	626
+FAM_00635	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	635
+FAM_00644	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	644
+FAM_00646	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	646
+FAM_00651	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	651
+FAM_00660	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	660
+FAM_00661	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	661
+FAM_00669	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	669
+FAM_00683	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	683
+FAM_00687	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	687
+FAM_00689	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	689
+FAM_00690	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	690
+FAM_00693	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	693
+FAM_00694	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	694
+FAM_00704	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	704
+FAM_00004	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	4
+FAM_00031	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	31
+FAM_00037	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	37
+FAM_00053	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	53
+FAM_00057	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	57
+FAM_00063	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	63
+FAM_00066	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	66
+FAM_00105	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	105
+FAM_00106	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	106
+FAM_00107	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	107
+FAM_00114	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	114
+FAM_00119	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	119
+FAM_00131	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	131
+FAM_00133	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	133
+FAM_00145	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	145
+FAM_00167	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	167
+FAM_00170	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	170
+FAM_00178	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	178
+FAM_00193	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	193
+FAM_00194	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	194
+FAM_00195	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	195
+FAM_00197	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	197
+FAM_00198	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	198
+FAM_00204	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	204
+FAM_00211	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	211
+FAM_00219	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	219
+FAM_00233	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	233
+FAM_00241	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	241
+FAM_00265	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	265
+FAM_00268	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	268
+FAM_00270	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	270
+FAM_00276	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	276
+FAM_00283	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	283
+FAM_00284	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	284
+FAM_00286	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	286
+FAM_00289	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	289
+FAM_00290	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	290
+FAM_00297	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	297
+FAM_00304	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	304
+FAM_00314	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	314
+FAM_00316	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	316
+FAM_00322	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	322
+FAM_00324	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	324
+FAM_00329	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	329
+FAM_00336	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	336
+FAM_00338	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	338
+FAM_00357	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	357
+FAM_00359	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	359
+FAM_00360	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	360
+FAM_00362	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	362
+FAM_00364	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	364
+FAM_00372	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	372
+FAM_00373	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	373
+FAM_00377	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	377
+FAM_00384	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	384
+FAM_00385	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	385
+FAM_00389	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	389
+FAM_00391	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	391
+FAM_00394	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	394
+FAM_00398	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	398
+FAM_00399	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	399
+FAM_00412	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	412
+FAM_00417	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	417
+FAM_00420	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	420
+FAM_00424	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	424
+FAM_00437	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	437
+FAM_00439	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	439
+FAM_00440	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	440
+FAM_00448	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	448
+FAM_00452	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	452
+FAM_00454	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	454
+FAM_00458	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	458
+FAM_00460	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	460
+FAM_00462	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	462
+FAM_00465	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	465
+FAM_00466	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	466
+FAM_00467	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	467
+FAM_00471	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	471
+FAM_00476	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	476
+FAM_00477	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	477
+FAM_00478	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	478
+FAM_00480	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	480
+FAM_00484	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	484
+FAM_00486	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	486
+FAM_00491	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	491
+FAM_00494	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	494
+FAM_00495	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	495
+FAM_00497	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	497
+FAM_00502	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	502
+FAM_00505	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	505
+FAM_00510	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	510
+FAM_00512	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	512
+FAM_00515	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	515
+FAM_00520	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	520
+FAM_00521	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	521
+FAM_00525	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	525
+FAM_00526	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	526
+FAM_00529	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	529
+FAM_00530	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	530
+FAM_00531	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	531
+FAM_00535	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	535
+FAM_00536	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	536
+FAM_00537	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	537
+FAM_00539	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	539
+FAM_00540	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	540
+FAM_00542	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	542
+FAM_00544	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	544
+FAM_00546	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	546
+FAM_00548	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	548
+FAM_00549	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	549
+FAM_00551	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	551
+FAM_00557	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	557
+FAM_00558	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	558
+FAM_00560	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	560
+FAM_00563	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	563
+FAM_00566	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	566
+FAM_00575	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	575
+FAM_00577	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	577
+FAM_00582	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	582
+FAM_00584	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	584
+FAM_00594	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	594
+FAM_00599	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	599
+FAM_00602	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	602
+FAM_00605	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	605
+FAM_00606	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	606
+FAM_00609	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	609
+FAM_00610	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	610
+FAM_00615	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	615
+FAM_00617	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	617
+FAM_00620	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	620
+FAM_00621	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	621
+FAM_00627	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	627
+FAM_00628	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	628
+FAM_00631	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	631
+FAM_00632	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	632
+FAM_00633	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	633
+FAM_00634	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	634
+FAM_00638	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	638
+FAM_00639	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	639
+FAM_00640	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	640
+FAM_00641	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	641
+FAM_00643	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	643
+FAM_00649	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	649
+FAM_00654	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	654
+FAM_00656	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	656
+FAM_00658	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	658
+FAM_00659	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	659
+FAM_00664	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	664
+FAM_00671	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	671
+FAM_00672	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	672
+FAM_00673	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	673
+FAM_00676	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	676
+FAM_00677	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	677
+FAM_00678	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	678
+FAM_00679	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	679
+FAM_00684	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	684
+FAM_00685	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	685
+FAM_00686	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	686
+FAM_00688	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	688
+FAM_00691	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	691
+FAM_00692	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	692
+FAM_00695	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	695
+FAM_00696	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	696
+FAM_00697	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	697
+FAM_00699	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	699
+FAM_00703	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	703
+FAM_00705	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	705
+FAM_00706	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	706
+FAM_00708	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	708
+FAM_00709	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	709
+FAM_00710	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	710
+FAM_00712	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	712
+FAM_00715	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	715
+FAM_00718	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	718
+FAM_00719	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	719
+FAM_00721	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	721
+FAM_00722	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	722
+FAM_00723	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	723
+FAM_00727	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	727
+FAM_00732	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	732
+FAM_00735	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	735
+FAM_00736	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	736
+FAM_00738	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	738
+FAM_00739	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	739
+FAM_00740	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	740
+FAM_00741	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	741
+FAM_00742	not_screened			pfam_profiles_top_novel.tsv (GCF absent from this table)	742
