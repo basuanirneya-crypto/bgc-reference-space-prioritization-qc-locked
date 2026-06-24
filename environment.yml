@@ -1,0 +1,19 @@
+name: bgc_priority
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+  dependencies:
+  - python>=3.9
+  - pandas>=1.5
+  - numpy>=1.23
+  - matplotlib>=3.6
+  - biopython>=1.80
+  - pyhmmer>=0.10
+  - scipy>=1.10
+  - scikit-learn>=1.2
+  - networkx>=3.0
+  - ncbi-amrfinderplus
+  - hmmer
+  - jupyter
+  - pip

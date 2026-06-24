@@ -1,0 +1,42 @@
+# Local/generated logs (curated results/ is tracked)
+logs/
+
+# Data files (genomes, GBKs, FASTAs — usually too large for git)
+data/antismash_output/
+data/clean_bgcs_regions/
+data/*.faa
+data/*.fasta
+data/*.fa
+data/*.gbk
+data/*.gb
+
+# AMRFinder database
+amr_env/
+amrfinder_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.env
+.venv
+env/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large intermediate outputs
+*.zip
+*.tar.gz
+*.db
+*.sqlite
+*.sqlite3

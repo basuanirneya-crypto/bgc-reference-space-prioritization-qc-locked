@@ -1,0 +1,12 @@
+# Python package requirements
+# Install with: pip install -r requirements.txt
+# Preferred: use environment.yml with conda (includes non-Python tools)
+
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.6
+biopython>=1.80
+pyhmmer>=0.10
+scipy>=1.10
+scikit-learn>=1.2
+networkx>=3.0
